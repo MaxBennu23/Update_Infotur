@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<configuration>
+	<configSections>
+  <sectionGroup name="applicationSettings" type="System.Configuration.ApplicationSettingsGroup, System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+   <section name="Infotur_Menu.Properties.Settings" type="System.Configuration.ClientSettingsSection, System, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false"/>
+  </sectionGroup>
+ </configSections>
+ <runtime>
+		<assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
+			<dependentAssembly>
+				<assemblyIdentity name="itextsharp" publicKeyToken="8354AE6D2174DDCA" culture="neutral"/>
+			</dependentAssembly>
+		</assemblyBinding>
+    <!--<appSettings>
+      <add key="SenderId" value="" />
+      <add key="PrivateKey" value="" />
+      <add key="DrakeIntegrationServiceUrl" value="https://i.drake.bz/MessageService" />
+    </appSettings>-->
+  </runtime>
+ <applicationSettings>
+  <Infotur_Menu.Properties.Settings>
+   <setting name="Infotur_svPesqWTS_WTSAirApplication" serializeAs="String">
+    <value>http://hmg1.webtravelsolutions.net/MotorAereo/WTSAirApplication.svc</value>
+   </setting>
+  </Infotur_Menu.Properties.Settings>
+ </applicationSettings>
+  <startup useLegacyV2RuntimeActivationPolicy="true"><supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.0"/></startup></configuration>
